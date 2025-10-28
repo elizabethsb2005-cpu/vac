@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BTS Merch Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background: #f3f0ff;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    /* Header */
+    .main-header {
+      position: relative;
+      border: 2px solid #6655FF;
+      background: #8c7bff;
+      min-height: 120px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      color: #fff;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Corner boxes attached to header */
+    .header-corner {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      border: 2px solid #fff;
+      background: #6655FF;
+      top: 0;
+      z-index: 2;
+      border-radius: 6px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+      text-align: center;
+    }
+    .header-corner.left  { left: 20px; }
+    .header-corner.right { right: 20px; }
+
+    /* Boxes */
+    .row.gap-3 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .box-lg, .box-sm, .wide-bar, .slim-bar, .center-btn > div {
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .box-lg {
+      flex: 1;
+      min-width: 280px;
+      height: 250px;
+      background: #d6cbff;
+      border: 2px solid #6655FF;
+      color: #3b0d85;
+      font-size: 20px;
+    }
+
+    .box-sm {
+      flex: 1;
+      min-width: 180px;
+      height: 180px;
+      background: #e6deff;
+      border: 2px solid #6655FF;
+      color: #3b0d85;
+      font-size: 16px;
+    }
+
+    .wide-bar {
+      height: 70px;
+      width: 100%;
+      background: #d6cbff;
+      border: 2px solid #6655FF;
+      color: #3b0d85;
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .slim-bar {
+      height: 30px;
+      width: 100%;
+      background: #e6deff;
+      border: 2px solid #6655FF;
+      color: #3b0d85;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .center-btn {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .center-btn > div {
+      background: #6655FF;
+      border: 2px solid #6655FF;
+      padding: 12px 48px;
+      min-width: 120px;
+      min-height: 40px;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .footer-bar {
+      border: 2px solid #6655FF;
+      background: #8c7bff;
+      height: 60px;
+      width: 100%;
+      border-radius: 10px;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="main-header">
+      BTS MERCH
+      <div class="header-corner left">ARMY</div>
+      <div class="header-corner right">BTS</div>
+    </div>
+
+    <div class="row gap-3">
+      <div class="box-lg">ALBUM</div>
+      <div class="box-lg">LIGHT STICK</div>
+    </div>
+
+    <div class="row gap-3">
+      <div class="box-sm">POSTER</div>
+      <div class="box-sm">HOODIE</div>
+      <div class="box-sm">ACCESSORY</div>
+    </div>
+
+    <div class="wide-bar">NEW ARRIVALS</div>
+    <div class="slim-bar">BEST SELLERS</div>
+
+    <div class="center-btn">
+      <div>SHOP NOW</div>
+    </div>
+
+    <div class="footer-bar">© BTS MERCH 2025</div>
+
+  </div>
+</body>
+</html>
